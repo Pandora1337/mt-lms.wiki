@@ -1,1 +1,0 @@
-This page describes Courses feature
